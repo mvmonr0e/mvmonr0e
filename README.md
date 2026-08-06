@@ -4,7 +4,7 @@
 
 - 💬 Ask me about **my pi setup!**
 
-- ⚡ Fun fact **i'm hard stuck 900 elo on chess dot com**
+- ⚡ Fun fact **i'm hard stuck ~~900~~ 1100 elo on chess dot com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
